@@ -1,0 +1,10 @@
+sistema de irrigação autónoma
+
+- sabe a que horas ligar a irrigação de uma horta e durante quanto tempo, assim como administrar fertilizantes, pesticidas, etc.
+
+*****
+
+Instalação do hardware (10€/m de estrutura, 30€ raspberry pi 3, 50€/sensor ótico, 30€/sensor de humidade do solo/2m^2, sensor de humidade do ar 100€), 80€ monitor, 50€ teclado e rato, 42,5€/hora da instalação + deslocação 1€/km
+Software (valor da licença+30%)
+Contrato mensal de assistência 200€
+
